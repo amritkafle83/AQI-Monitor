@@ -6749,3 +6749,6 @@
 2026-12-19 00:18:08,182 - INFO - System Startup Initiated.
 2026-12-19 00:18:08,444 - INFO - Data successfully fetched from API.
 2026-12-19 00:18:08,453 - INFO - SQL Success: Measurements stored.
+2026-12-19 04:11:46,138 - INFO - System Startup Initiated.
+2026-12-19 04:11:46,259 - INFO - Data successfully fetched from API.
+2026-12-19 04:11:46,270 - INFO - SQL Success: Measurements stored.
